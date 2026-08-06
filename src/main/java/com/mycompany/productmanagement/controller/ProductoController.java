@@ -8,6 +8,6 @@ package com.mycompany.productmanagement.controller;
  *
  * @author Coder
  */
-public class ProductoController {
+abstract class ProductoController {
     
 }

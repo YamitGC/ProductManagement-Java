@@ -4,10 +4,41 @@
  */
 package com.mycompany.productmanagement.repository;
 
-/**
- *
- * @author Coder
- */
+import com.mycompany.productmanagement.model.Producto;
+
+import java.util.ArrayList;
+
 public class ProductoRepository {
+    private ArrayList<Producto> listaProducto = new ArrayList<>();
     
+    public void guardar(Producto producto){
+        listaProducto.add(producto);
+    }
+    
+    public ArrayList<Producto> listarTodos(){
+        return new ArrayList<>(listaProducto);
+    }
+    
+    public Producto buscarPorCodigo(String codigo){
+    
+        for (Producto producto : listaProducto){
+        
+            if(producto.getCodigo().equals(codigo)){
+            
+                return producto;
+            }
+        
+        }
+    return null;
+    }
+    
+    public boolean eliminarPorCodigo(String codigo){
+        return listaProducto.remove(buscarPorCodigo(codigo));
+    }
+    
+    public boolean existeCodigo(String codigo){
+        return buscarPorCodigo(codigo) != null;
+    }
+    
+
 }
