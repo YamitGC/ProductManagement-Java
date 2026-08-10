@@ -4,9 +4,9 @@
  */
 package com.mycompany.productmanagement.repository;
 
-import com.mycompany.productmanagement.model.Producto;
-
 import java.util.ArrayList;
+
+import com.mycompany.productmanagement.model.Producto;
 
 public class ProductoRepository {
     private ArrayList<Producto> listaProducto = new ArrayList<>();
